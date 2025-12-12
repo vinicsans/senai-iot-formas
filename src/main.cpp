@@ -11,7 +11,7 @@ void reconnect();
 const char* ssid = "SENAI IoT";
 const char* password = "Senai@IoT";
 const char* mqtt_server = "broker.hivemq.com";
-const char* topic = "esp32/comando/formas";
+const char* topic = "servo/comando";
 
 WiFiClient espClient;
 PubSubClient client(espClient);
